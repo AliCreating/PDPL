@@ -6,7 +6,8 @@
 **Frameworks:** Saudi PDPL + Implementing Regulations + Transfer Regulations (SDAIA) · NCA ECC-2:2024 / CCC-2:2024 / DCC-1:2022 {{+ sector}}  
 **Assessment type:** automated-assisted technical review (code, data files, last {{N}} commits{{, live read-only checks}})
 
-> This report is a technical readiness assessment produced with an AI agent. It is not legal advice and not a certification of compliance. Validate conclusions with a qualified Saudi data-protection advisor.
+> **FOR TESTING PURPOSES ONLY. VERIFY EVERYTHING YOURSELF.**
+> This report was produced by an AI agent using pattern matching and legal summaries that may be incomplete, wrong or out of date. It is not legal advice, not a security audit and not proof of compliance. It may miss real violations and may report false ones. A high score does not mean you comply. Check every finding, and everything not found, against the official texts and with a qualified Saudi data-protection lawyer before acting. No warranty; use at your own risk.
 
 ---
 

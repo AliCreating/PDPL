@@ -97,9 +97,9 @@ Writing guidance:
 - Findings ordered by severity. Each: what's wrong, why it matters (article + realistic consequence), evidence, concrete fix (code-level when possible).
 - Organisational gaps go in the "Documents & processes to-do" list, not mixed with code findings.
 - Don't inflate: a missing `Permissions-Policy` header is Low, not High. Don't deflate: a CSV of real national IDs in the repo is Critical even if it is "just test data" someone copied from production.
-- Include the disclaimer from the template.
+- Keep the template's disclaimer block word for word at the top of the report, even for short reports. People forward these, and a score without the warning reads like a certificate.
 
-Then reply in chat with: overall score + traffic light, the top 5 issues (one line each), the report path, and ask which findings they want fixed. Only start fixing after they choose — the audit itself never changes code.
+Then reply in chat with: one line saying this is for testing purposes only and every result must be verified by them, the overall score + traffic light, the top 5 issues (one line each), the report path, and ask which findings they want fixed. Only start fixing after they choose — the audit itself never changes code.
 
 ## Severity and status quick reference
 Critical 10 · High 6 · Medium 3 · Low 1 · Info 0. Any open Critical makes the overall light Red.
