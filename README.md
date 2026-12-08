@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="تأكَّد من الخصوصية والأمان قبل ما تنشر مشروعك" width="100%">
+</p>
+
 # pdpl-audit — Saudi PDPL & security compliance scanner 
 
 An agent skill that audits a software project for readiness under Saudi Arabia's **Personal Data Protection Law (PDPL)** and related rules, then writes a report with a score, findings mapped to articles and controls, `file:line` evidence, and fixes.
