@@ -1,4 +1,4 @@
-# pdpl-audit — Saudi PDPL & security compliance scanner (Claude Code skill)
+# pdpl-audit — Saudi PDPL & security compliance scanner 
 
 An agent skill that audits a software project for readiness under Saudi Arabia's **Personal Data Protection Law (PDPL)** and related rules, then writes a report with a score, findings mapped to articles and controls, `file:line` evidence, and fixes.
 
