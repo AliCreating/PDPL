@@ -4,6 +4,8 @@
 
 # pdpl-audit — Saudi PDPL & security compliance scanner 
 
+[![skills.sh](https://skills.sh/b/AliCreating/PDPL)](https://skills.sh/AliCreating/PDPL)
+
 An agent skill that audits a software project for readiness under Saudi Arabia's **Personal Data Protection Law (PDPL)** and related rules, then writes a report with a score, findings mapped to articles and controls, `file:line` evidence, and fixes.
 
 > [!WARNING]
