@@ -1,0 +1,11 @@
+{
+  "name": "pdpl-audit",
+  "version": "0.1.0",
+  "description": "Agent skill that audits a software project against Saudi PDPL, NCA cybersecurity controls and sector rules.",
+  "bin": { "pdpl-audit": "bin/install.js" },
+  "files": ["bin", "pdpl-audit", "CHANGELOG.md"],
+  "engines": { "node": ">=16.7" },
+  "keywords": ["pdpl", "saudi", "privacy", "compliance", "claude-code", "agent-skill"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/AliCreating/PDPL.git" }
+}
